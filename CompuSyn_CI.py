@@ -3,6 +3,13 @@ import pandas as pd
 from dataclasses import dataclass
 from scipy import stats
 
+#
+# This piece of code is written by adapting the method defined by TING-CHAO CHOU
+# Chou T, Martin N. CompuSyn software. CompuSyn for drug combinations: PC software and user’s guide: 
+# a computer program for quantitation of synergism and antagonism in drug combinations, and the determination of IC50 and ED50 and LD50 values. 
+# ComboSyn Inc., Paramus, NJ. 2005
+#
+
 # ---------- Utilities ----------
 def clamp(x, lo=1e-6, hi=0.99):
     return np.clip(x, lo, hi)
